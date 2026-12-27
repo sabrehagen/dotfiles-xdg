@@ -20,6 +20,7 @@ x-scheme-handler/tg=org.telegram.desktop._3e485da34fc040f9218e3891ecde1e6c.deskt
 x-scheme-handler/claude-cli=claude-code-url-handler.desktop
 x-scheme-handler/t3code=com.t3tools.T3Code.desktop
 x-scheme-handler/ton=org.telegram.desktop._3e485da34fc040f9218e3891ecde1e6c.desktop
+x-scheme-handler/screenpipe=screenpipe-app-handler.desktop
 
 [Added Associations]
 x-scheme-handler/tonsite=org.telegram.desktop._3e485da34fc040f9218e3891ecde1e6c.desktop;org.telegram.desktop._18faa92ddda377ceaa5a576303af9e59.desktop;
